@@ -57,6 +57,7 @@ class Air352ApiClient:
         return {
             "Content-Type": "application/json;charset=utf-8",
             "Authorization": f"Token {token}",
+            "User-Agent": "352Life/1.0",
             "ts": ts,
             "sign": sign,
         }
